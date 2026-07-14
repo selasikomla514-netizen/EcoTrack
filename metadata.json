@@ -1,0 +1,6 @@
+{
+  "name": "EcoTrack Ghana",
+  "description": "A dual-sided digital waste logistics platform connecting urban households with waste collectors in Ghana, optimizing pickup routes, and tracking plastic recycling rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
